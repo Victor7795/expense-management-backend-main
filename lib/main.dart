@@ -31,7 +31,11 @@ Future<void> seedCompaniesDemo() async {
     const CompanyModel(name: 'Acme Corp', country: 'USA', currencyCode: 'USD'),
     const CompanyModel(name: 'Globex Ltd', country: 'UK', currencyCode: 'GBP'),
     const CompanyModel(name: 'Innotech', country: 'India', currencyCode: 'INR'),
-    const CompanyModel(name: 'Soylent', country: 'Germany', currencyCode: 'EUR'),
+    const CompanyModel(
+      name: 'Soylent',
+      country: 'Germany',
+      currencyCode: 'EUR',
+    ),
     const CompanyModel(name: 'Umbrella', country: 'Japan', currencyCode: 'JPY'),
   ];
   for (final c in samples) {
